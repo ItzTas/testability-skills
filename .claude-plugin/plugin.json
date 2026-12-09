@@ -1,0 +1,8 @@
+{
+  "name": "testability",
+  "version": "0.1.0",
+  "description": "Makes Claude plan and build the means to verify its own work (flags for prompts, isolated test builds, fake clocks, test accounts, dry runs) instead of leaving the checks to you.",
+  "author": {
+    "name": "ItzTas"
+  }
+}

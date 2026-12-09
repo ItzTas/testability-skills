@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "testability",
+  "description": "Makes Claude plan and build the means to verify its own work (flags for prompts, isolated test builds, fake clocks, test accounts, dry runs) instead of leaving the checks to you.",
+  "owner": {
+    "name": "ItzTas"
+  },
+  "plugins": [
+    {
+      "name": "testability",
+      "description": "Makes Claude plan and build the means to verify its own work (flags for prompts, isolated test builds, fake clocks, test accounts, dry runs) instead of leaving the checks to you.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
